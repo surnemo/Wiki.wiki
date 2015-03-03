@@ -1,1 +1,0 @@
-"Veni, vidi, wiki". I came. I saw. I wiki'd
