@@ -1,1 +1,1 @@
-Welcome to the Wiki wiki!
+[Main Page.](https://github.com/surnemo/Wiki/wiki/Sur-Nemo%27s-Wiki)
