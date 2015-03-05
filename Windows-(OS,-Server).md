@@ -1,1 +1,1 @@
-Under construction, come back later.
+[Windows Application Dump Files](https://github.com/surnemo/Wiki/wiki/Export-Crash-Dumps)
