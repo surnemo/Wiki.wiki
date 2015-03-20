@@ -4,6 +4,6 @@ For all things [Windows!](https://github.com/surnemo/Wiki/wiki/Windows-%28OS,-Se
 
 For all things [Linux!](https://github.com/surnemo/Wiki/wiki/Linux-%28Debian-Based%29) (Updated 3/4/15)
 
-My [Powershell](https://github.com/surnemo/Wiki/wiki/Powershell) things!
+My [Powershell](https://www.dropbox.com/home/Powershell%20Stuff) things!
 
 [App Packaging using App-V!](https://github.com/surnemo/Wiki/wiki/Application-Packaging-%28Recipes,-tips%29)
