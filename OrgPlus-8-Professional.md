@@ -1,6 +1,6 @@
 Application Info:
 
-Vender : [Insperity](http://www.orgplus.com/)
+Vendor : [Insperity](http://www.orgplus.com/)
 
 Application type : Chart Application stating who reports to who and organising workforce.
 
