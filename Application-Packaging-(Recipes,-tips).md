@@ -9,3 +9,4 @@ Applications
 
 Tips
 
+[Exclusion Paths](https://github.com/surnemo/Wiki/wiki/App-V-Exclusion-Paths)
