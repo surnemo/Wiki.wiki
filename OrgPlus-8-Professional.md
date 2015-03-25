@@ -1,8 +1,8 @@
 Application Info:
 
-[Application Vender](http://www.orgplus.com/)
+Vender : [Insperity](http://www.orgplus.com/)
 
-Application type : Chart Application stating who reports to who.
+Application type : Chart Application stating who reports to who and organising workforce.
 
 Steps to App-V :
 
