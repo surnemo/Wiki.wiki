@@ -6,7 +6,7 @@ Applications
 
 [OrgPlus 8 Professional](https://github.com/surnemo/Wiki/wiki/OrgPlus-8-Professional)
 
-HotDocs
+[HotDocs](https://github.com/surnemo/Wiki/wiki/HotDocs-%28User%29)
 
 ________________________________________________________________________________________________________________
 Tips
