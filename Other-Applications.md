@@ -1,0 +1,3 @@
+- RES
+- VMWare Workstation
+- Microsoft Application Virtualization 5
