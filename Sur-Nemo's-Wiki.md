@@ -7,3 +7,5 @@ For all things [Linux!](https://github.com/surnemo/Wiki/wiki/Linux-%28Debian-Bas
 My [Powershell](https://www.dropbox.com/home/Powershell%20Stuff) things!
 
 [App Packaging using App-V!](https://github.com/surnemo/Wiki/wiki/Application-Packaging-%28Recipes,-tips%29)
+
+Other Applications...
