@@ -8,6 +8,8 @@ Applications
 
 [HotDocs](https://github.com/surnemo/Wiki/wiki/HotDocs-%28User%29)
 
+SnagIt 12
+
 ________________________________________________________________________________________________________________
 Tips
 
