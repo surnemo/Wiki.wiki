@@ -9,3 +9,5 @@ My [Powershell](https://www.dropbox.com/home/Powershell%20Stuff) things!
 [App Packaging using App-V!](https://github.com/surnemo/Wiki/wiki/Application-Packaging-%28Recipes,-tips%29)
 
 [Other Applications](https://github.com/surnemo/Wiki/wiki/Other-Applications)...
+
+[Other Resources for everything else](http://804tech.com/) (Because Tmassa is cool)
