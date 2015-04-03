@@ -10,6 +10,8 @@ Applications
 
 [SnagIt 12](https://github.com/surnemo/Wiki/wiki/SnagIt-12)
 
+[Creative Suite CS6](https://github.com/surnemo/Wiki/wiki/Creative-Suite)
+
 ________________________________________________________________________________________________________________
 Tips
 
